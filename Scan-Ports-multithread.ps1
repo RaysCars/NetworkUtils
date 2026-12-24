@@ -1,5 +1,5 @@
 <#
-   .AUTHOR Mark McInturff - ***REMOVED*** or ***REMOVED***
+   .AUTHOR Mark McInturff
    
    .VERSION 2022.12.20
    
